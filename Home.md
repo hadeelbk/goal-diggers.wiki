@@ -2,6 +2,7 @@ Server
 - modularize controller
 - move ds.js to models folder
 - remove mock data from venues model -> to it's own seed file in root folder
+- add cors config (so we don't accept requests from everywhere)
 
 Client
 - remove duplicate venue images from frontend (two football folders) and/or backend (one football folder)?
