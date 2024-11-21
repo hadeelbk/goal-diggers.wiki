@@ -1,18 +1,15 @@
 Server
 - modularize controller
-- move ds.js to models folder
-- remove mock data from venues model -> to it's own seed file in root folder
+- rename ds.js to db.js
 - add cors config (so we don't accept requests from everywhere)
+- remove node_modules from git
 
 Client
 - remove duplicate venue images from frontend (two football folders) and/or backend (one football folder)?
-- remove assets and public folder (leftover from vite template)
+- remove assets leftover from vite template
 - consolitate state and context
 - put all backend calls into separate apiService
 - divide components into components and pages
-- venues are refetched every time something changes in the game state, avoidable?
-- do we really need all info saved to state in App.jsx and also in the context?
-- break up large components GameDetails, GamesPerVenue, HostGameForm
 
 Improvements
 - serve venue images from server as static files, also optimise images
@@ -28,12 +25,22 @@ Won't Fix
 
 
 1. Step
-- breaking up pages and components -> branch: components-refactor
-- refactoring backend -> branch: backend-refactor
-- setting up apiService -> branch: api-service
+- breaking up pages and components
+- refactoring backend
+- setting up apiService
 
 2. Step
 - refactoring components (state, context, fetching)
+- TS conversion backend
 
 3. Step
-- ...
+- TS conversion client
+- backend testing
+
+4. Step
+- client testing
+- e2e testing
+
+5. Step
+- bug fixes
+- prepare presentation
